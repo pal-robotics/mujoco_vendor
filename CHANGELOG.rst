@@ -2,6 +2,15 @@
 Changelog for package mujoco_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Update lodepng pin to match MuJoCo 4.2.0
+* Bump MuJoCo to 4.2.0
+* Document MuJoCo 4.0.0 executables and upgrade steps in README
+* Update lodepng pin to match MuJoCo 4.0.0
+* Bump MuJoCo to 4.0.0
+* Contributors: Sai Kishor Kothakota
+
 0.1.2 (2026-11-05)
 ------------------
 * Rename mujoco and lodepng targets to match conda + a placeholder (`#17 <https://github.com/pal-robotics/mujoco_vendor/issues/17>`_)
