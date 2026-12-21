@@ -20,7 +20,7 @@ endif()
 
 include(FetchContent)
 
-set(MUJOCO_VERSION "4.0.0")
+set(MUJOCO_VERSION "4.2.0")
 set(MUJOCO_DOWNLOAD_URL "https://github.com/google-deepmind/mujoco/releases/download/${MUJOCO_VERSION}")
 
 # Detect system and architecture for appropriate asset selection
