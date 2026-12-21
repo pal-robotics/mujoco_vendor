@@ -2,8 +2,8 @@
 Changelog for package mujoco_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.1.3 (2026-12-21)
+------------------
 * Update lodepng pin to match MuJoCo 4.2.0
 * Bump MuJoCo to 4.2.0
 * Document MuJoCo 4.0.0 executables and upgrade steps in README
